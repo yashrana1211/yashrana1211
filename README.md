@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hey, I'm Yash Rana 👋
 
-<!--
-**yashrana1211/yashrana1211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Offensive Security Engineer
 
-Here are some ideas to get you started:
+I'm building my foundations in Cybersecurity, Programming and Computer Science, with a long-term interest in Offensive Security, AI Security and Hardware Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Areas of Interest
+
+- 🔐 Offensive Security & Penetration Testing
+- 🛡️ Red Teaming & Vulnerability Research
+- 🤖 Artificial Intelligence & Machine Learning
+- 🧠 AI Security & LLM Red Teaming
+- 🔧 Hardware & Embedded Systems Security
+- 🌐 IoT Security & Firmware Analysis
+- ☁️ Cloud Security & DevSecOps
+
+### 📚 Currently Learning
+
+- Python Programming
+- Computer Networking
+- Linux Administration
+- Cybersecurity Fundamentals
+
+### 🛠️ Technologies I'm Exploring
+
+- Python
+- Linux
+- Git & GitHub
+- Kali Linux
+- Raspberry Pi
+- Arduino & ESP32
+
+### 🚀 My Goals
+
+- Build strong programming and networking foundations.
+- Develop practical penetration-testing skills.
+- Explore AI and LLM security.
+- Learn hardware and IoT security.
+- Build and document real-world security projects.
+
+### 🤝 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/yashrana11
+
+
+
+*Learning continuously. Building practically. Securing intelligently.*
+
